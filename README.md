@@ -329,11 +329,11 @@ See `LICENSE` for details.
 
 ## Versioning and releases
 
-ASPIS uses semantic versioning for tagged public releases. The first public
-release is being prepared as `v1.0.0`; until that tag is published, the
-`main` branch should be treated as the current development state rather than
-an immutable release. Release changes are summarized in `CHANGELOG.md`, and
-the corresponding release notes are kept under `docs/releases/`.
+ASPIS uses semantic versioning for tagged public releases. The first stable
+release is `v1.0.0`. Use a tagged release for reproducible analyses; the
+`main` branch represents the current development state. Release changes are
+summarized in `CHANGELOG.md`, and the corresponding release notes are kept
+under `docs/releases/`.
 
 ## Citation
 

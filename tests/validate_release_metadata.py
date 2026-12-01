@@ -32,8 +32,8 @@ def main() -> int:
     assert author["given-names"] == "Francesco"
     assert author["family-names"] == "Santini"
     assert author["orcid"] == f"https://orcid.org/{EXPECTED_ORCID}"
-    assert "Sapienza University of Rome" in author["affiliation"]
     assert "Max Delbrück Center" in author["affiliation"]
+    assert "Sapienza" not in author["affiliation"]
 
     zenodo = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
     assert zenodo["version"] == EXPECTED_VERSION
@@ -48,7 +48,8 @@ def main() -> int:
     assert creator["affiliation"] == author["affiliation"]
 
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
-    assert f"## [{EXPECTED_VERSION}]" in changelog
+    assert f"## [{EXPECTED_VERSION}] - 2026-12-01" in changelog
+    assert "forthcoming" not in changelog
     release_notes = ROOT / "docs" / "releases" / f"v{EXPECTED_VERSION}.md"
     assert release_notes.is_file()
 

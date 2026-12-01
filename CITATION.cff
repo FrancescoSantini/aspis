@@ -7,7 +7,7 @@ authors:
   - family-names: Santini
     given-names: Francesco
     orcid: "https://orcid.org/0000-0003-3345-7106"
-    affiliation: "Max Delbrück Center for Molecular Medicine in the Helmholtz Association (MDC), Berlin, Germany; Sapienza University of Rome, Rome, Italy"
+    affiliation: "Max Delbrück Center for Molecular Medicine in the Helmholtz Association (MDC), Berlin, Germany"
 abstract: >-
   ASPIS is a Snakemake workflow for reproducible RNA-seq, smallRNA/miRNA-seq,
   and integrated multi-assay sequencing projects. It plans assay-aware

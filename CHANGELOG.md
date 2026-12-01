@@ -4,7 +4,7 @@ All notable changes to ASPIS are documented in this file.
 
 The project follows semantic versioning for tagged public releases.
 
-## [1.0.0] - forthcoming
+## [1.0.0] - 2026-12-01
 
 First public, citable ASPIS release.
 
