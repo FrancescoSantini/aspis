@@ -3,6 +3,7 @@ message: "If you use ASPIS in your work, please cite this software release."
 title: "ASPIS: Assay-aware Sequencing Pipeline for Integrative Studies"
 type: software
 version: 1.0.0
+doi: "10.5281/zenodo.24715851"
 authors:
   - family-names: Santini
     given-names: Francesco

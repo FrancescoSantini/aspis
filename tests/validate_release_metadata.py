@@ -15,6 +15,8 @@ EXPECTED_VERSION = "1.0.0"
 EXPECTED_ORCID = "0000-0003-3345-7106"
 EXPECTED_LICENSE = "GPL-3.0-or-later"
 EXPECTED_TITLE = "ASPIS: Assay-aware Sequencing Pipeline for Integrative Studies"
+EXPECTED_VERSION_DOI = "10.5281/zenodo.24715851"
+EXPECTED_CONCEPT_DOI = "10.5281/zenodo.24715850"
 
 
 def main() -> int:
@@ -27,6 +29,7 @@ def main() -> int:
     assert citation["title"] == EXPECTED_TITLE
     assert citation["license"] == EXPECTED_LICENSE
     assert citation["repository-code"] == "https://github.com/FrancescoSantini/aspis"
+    assert citation["doi"] == EXPECTED_VERSION_DOI
     assert len(citation["authors"]) == 1
     author = citation["authors"][0]
     assert author["given-names"] == "Francesco"
@@ -57,6 +60,8 @@ def main() -> int:
     assert "## Citation" in readme
     assert "CITATION.cff" in readme
     assert EXPECTED_VERSION in readme
+    assert EXPECTED_VERSION_DOI in readme
+    assert EXPECTED_CONCEPT_DOI in readme
 
     assert re.fullmatch(r"\d{4}-\d{4}-\d{4}-\d{4}", EXPECTED_ORCID)
     print("release metadata contract ok")

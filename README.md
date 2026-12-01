@@ -1,5 +1,7 @@
 # ASPIS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24715850.svg)](https://doi.org/10.5281/zenodo.24715850)
+
 ASPIS (Assay-aware Sequencing Pipeline for Integrative Studies) is a 
 Snakemake 9 workflow for reproducible RNA-seq, smallRNA/miRNA-seq,
 and integrated multi-assay sequencing projects. It materializes sequencing
@@ -342,8 +344,10 @@ ready-to-copy software citation from that file, while `.zenodo.json` supplies
 the corresponding metadata for archival of tagged releases through Zenodo.
 
 The sole software creator for v1.0.0 is Francesco Santini
-(ORCID: `0000-0003-3345-7106`). Once the release has been archived, the
-version DOI and concept DOI will be added here.
+(ORCID: `0000-0003-3345-7106`). Cite the archived v1.0.0 release using
+[doi:10.5281/zenodo.24715851](https://doi.org/10.5281/zenodo.24715851).
+The concept DOI for all ASPIS versions is
+[doi:10.5281/zenodo.24715850](https://doi.org/10.5281/zenodo.24715850).
 
 ## Reproducibility Notes
 
