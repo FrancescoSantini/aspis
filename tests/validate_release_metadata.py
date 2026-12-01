@@ -17,6 +17,13 @@ EXPECTED_LICENSE = "GPL-3.0-or-later"
 EXPECTED_TITLE = "ASPIS: Assay-aware Sequencing Pipeline for Integrative Studies"
 EXPECTED_VERSION_DOI = "10.5281/zenodo.24715851"
 EXPECTED_CONCEPT_DOI = "10.5281/zenodo.24715850"
+EXPECTED_BENCHMARK_DOI = "10.5281/zenodo.24716352"
+EXPECTED_BENCHMARK_CONCEPT_DOI = "10.5281/zenodo.24716351"
+EXPECTED_AFFILIATION = (
+    "Berlin Institute for Medical Systems Biology (BIMSB), "
+    "Max Delbrück Center for Molecular Medicine in the Helmholtz Association "
+    "(MDC), Berlin, Germany"
+)
 
 
 def main() -> int:
@@ -35,7 +42,7 @@ def main() -> int:
     assert author["given-names"] == "Francesco"
     assert author["family-names"] == "Santini"
     assert author["orcid"] == f"https://orcid.org/{EXPECTED_ORCID}"
-    assert "Max Delbrück Center" in author["affiliation"]
+    assert author["affiliation"] == EXPECTED_AFFILIATION
     assert "Sapienza" not in author["affiliation"]
 
     zenodo = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
@@ -49,6 +56,13 @@ def main() -> int:
     assert creator["name"] == "Santini, Francesco"
     assert creator["orcid"] == EXPECTED_ORCID
     assert creator["affiliation"] == author["affiliation"]
+    assert zenodo["related_identifiers"] == [
+        {
+            "identifier": EXPECTED_BENCHMARK_DOI,
+            "relation": "isSupplementedBy",
+            "resource_type": "dataset",
+        }
+    ]
 
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
     assert f"## [{EXPECTED_VERSION}] - 2026-12-01" in changelog
@@ -62,6 +76,8 @@ def main() -> int:
     assert EXPECTED_VERSION in readme
     assert EXPECTED_VERSION_DOI in readme
     assert EXPECTED_CONCEPT_DOI in readme
+    assert EXPECTED_BENCHMARK_DOI in readme
+    assert EXPECTED_BENCHMARK_CONCEPT_DOI in readme
 
     assert re.fullmatch(r"\d{4}-\d{4}-\d{4}-\d{4}", EXPECTED_ORCID)
     print("release metadata contract ok")

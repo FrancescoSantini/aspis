@@ -349,6 +349,12 @@ The sole software creator for v1.0.0 is Francesco Santini
 The concept DOI for all ASPIS versions is
 [doi:10.5281/zenodo.24715850](https://doi.org/10.5281/zenodo.24715850).
 
+The checksum-verified synthetic and public ENCODE benchmark evidence for
+v1.0.0 is archived separately as a dataset at
+[doi:10.5281/zenodo.24716352](https://doi.org/10.5281/zenodo.24716352). Its
+concept DOI is
+[doi:10.5281/zenodo.24716351](https://doi.org/10.5281/zenodo.24716351).
+
 ## Reproducibility Notes
 
 - Keep raw sequencing data outside the Git repository.

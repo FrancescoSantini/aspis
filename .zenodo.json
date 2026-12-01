@@ -5,7 +5,7 @@
     {
       "name": "Santini, Francesco",
       "orcid": "0000-0003-3345-7106",
-      "affiliation": "Max Delbrück Center for Molecular Medicine in the Helmholtz Association (MDC), Berlin, Germany"
+      "affiliation": "Berlin Institute for Medical Systems Biology (BIMSB), Max Delbrück Center for Molecular Medicine in the Helmholtz Association (MDC), Berlin, Germany"
     }
   ],
   "version": "1.0.0",
@@ -21,5 +21,12 @@
     "Snakemake",
     "high-performance computing",
     "bioinformatics workflow"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24716352",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
   ]
 }

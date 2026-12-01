@@ -241,6 +241,11 @@ for every copied file and creates `bundle.done` only after successful assembly.
 Archive that directory with the site-preferred archival tool after inspecting
 the manifest.
 
+The checksum-verified benchmark evidence used for the ASPIS v1.0.0 evaluation
+is archived at [doi:10.5281/zenodo.24716352](https://doi.org/10.5281/zenodo.24716352).
+The dataset contains synthetic and public ENCODE evidence only; raw sequencing
+reads and private biological experiments are excluded.
+
 ## Interpretation boundaries
 
 - The committed fixture validates known signal propagation and end-to-end
