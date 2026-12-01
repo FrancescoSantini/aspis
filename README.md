@@ -312,6 +312,8 @@ Detailed documentation lives in `docs/`:
 - `docs/configuration_reference.md`: configuration and intake reference.
 - `docs/benchmarking.md`: local and G100 benchmark execution, accounting,
   comparison figures, and evidence-bundle assembly.
+- `docs/releasing.md`: metadata validation, tagging, GitHub release and Zenodo
+  archival procedure.
 
 Cluster execution should be adapted through the project config, environment,
 Snakemake CLI defaults, or `profiles/slurm/`.
@@ -324,6 +326,24 @@ Foundation, either version 3 of the License, or (at your option) any later
 version.
 
 See `LICENSE` for details.
+
+## Versioning and releases
+
+ASPIS uses semantic versioning for tagged public releases. The first public
+release is being prepared as `v1.0.0`; until that tag is published, the
+`main` branch should be treated as the current development state rather than
+an immutable release. Release changes are summarized in `CHANGELOG.md`, and
+the corresponding release notes are kept under `docs/releases/`.
+
+## Citation
+
+Citation metadata for ASPIS is provided in `CITATION.cff`. GitHub displays a
+ready-to-copy software citation from that file, while `.zenodo.json` supplies
+the corresponding metadata for archival of tagged releases through Zenodo.
+
+The sole software creator for v1.0.0 is Francesco Santini
+(ORCID: `0000-0003-3345-7106`). Once the release has been archived, the
+version DOI and concept DOI will be added here.
 
 ## Reproducibility Notes
 

@@ -1,0 +1,25 @@
+{
+  "title": "ASPIS: Assay-aware Sequencing Pipeline for Integrative Studies",
+  "description": "ASPIS is a Snakemake workflow for reproducible RNA-seq, smallRNA/miRNA-seq, and integrated multi-assay sequencing projects. It provides assay-aware execution, HPC support, provenance capture, machine-readable evidence tables, and integrated HTML and PDF reports.",
+  "creators": [
+    {
+      "name": "Santini, Francesco",
+      "orcid": "0000-0003-3345-7106",
+      "affiliation": "Max Delbrück Center for Molecular Medicine in the Helmholtz Association (MDC), Berlin, Germany; Sapienza University of Rome, Rome, Italy"
+    }
+  ],
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "GPL-3.0-or-later",
+  "language": "eng",
+  "keywords": [
+    "RNA-seq",
+    "smallRNA-seq",
+    "miRNA-seq",
+    "multi-omics integration",
+    "Snakemake",
+    "high-performance computing",
+    "bioinformatics workflow"
+  ]
+}
